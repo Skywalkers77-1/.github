@@ -39,13 +39,13 @@ When the system isn't sure (no matching contract, all evidence checks failed, li
 ![Contracts with Inline Queries](assets/contracts.png)
 
 ### Violation Analysis
-![Violation Analysis](assets/Violation-Analysis.png)
+![Violation Analysis](assets/ViolationAnalysis.png)
 
 ### Audit Trace & Line Evaluations
-![Audit Trace & Line Evaluations](assets/Audit-Trace.png)
+![Audit Trace & Line Evaluations](assets/AuditTrace.png)
 
 ### Highlighted PDFs
-![Highlighted PDFs](assets/Highlighted-PDF.png)
+![Highlighted PDFs](assets/HighlightedPDF.png)
 
 ---
 
