@@ -2,6 +2,8 @@
 
 **Contract compliance you can actually audit.**
 
+[![Video Demo](https://img.shields.io/badge/▶_Video_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/YDsY8cSbjls) [![Slides](https://img.shields.io/badge/📄_Slides-0077B5?style=for-the-badge&logo=googledocs&logoColor=white)](https://drive.google.com/file/d/1zQPpU_O21IU1ti_Yah_hCYzJ73DzN9kK/view?usp=sharing)
+
 Docuflow reads your vendor contracts, pulls out the pricing rules, checks every invoice line against them, and shows you exactly why it flagged or cleared each charge, down to the word-for-word contract quote it relied on.
 
 Built for AP and procurement teams who need to catch overcharges before they become write-offs, without trusting a black box.
